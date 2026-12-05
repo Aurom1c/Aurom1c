@@ -1,16 +1,33 @@
-##I am loyal to Viltrume
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My First Webpage</title>
+</head>
+<body>
+  <header>
+    <h1>Welcome</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-<!--
-**Aurom1c/Aurom1c** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <main>
+    <section id="about">
+      <h2>About This Page</h2>
+      <p>This is a basic paragraph of text.</p>
+      <ul>
+        <li>First item</li>
+        <li>Second item</li>
+      </ul>
+      <img src="image.jpg" alt="Description of the image">
+    </section>
+  </main>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <footer>
+    <p>&copy; 2026 My Site</p>
+  </footer>
+</body>
+</html>
